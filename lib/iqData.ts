@@ -34,6 +34,7 @@ export const playerIQMap: Record<string, number> = {
   "gonzi": 7.0,
   "mati p": 5.4,
   "cris": 5.2,
+  "demian": 8.2,
 };
 
 // Función para obtener el boost matemático
