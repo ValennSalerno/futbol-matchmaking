@@ -656,7 +656,7 @@ export default function DashboardInteractive({
                       const pos = p.rank;
                       const isTop3 = pos <= 3;
                       const isSudamericana = pos >= 4 && pos <= 10;
-                      const isDescenso = pos >= 21 && pos <= 25;
+                      const isDescenso = pos >= 22 && pos <= 26;
 
                       let rowBg = "hover:bg-slate-800/50";
                       if (isTop3 || isSudamericana) {

@@ -92,15 +92,15 @@ export default async function Home() {
   ];
 
   const sanciones = [
-    { cant: 8, nombre: "Cris", motivo: "No jugó en al menos 8 meses" },
-    { cant: 7, nombre: "Peluque", motivo: "No jugó en al menos 7 meses" },
-    { cant: 7, nombre: "Dylan", motivo: "No jugó en al menos 7 meses" },
+    { cant: 9, nombre: "Cris", motivo: "No jugó en al menos 9 meses" },
+    { cant: 8, nombre: "Peluque", motivo: "No jugó en al menos 8 meses" },
+    { cant: 8, nombre: "Dylan", motivo: "No jugó en al menos 8 meses" },
     { cant: 4, nombre: "Gonzi", motivo: "No jugó en al menos 4 meses" },
+    { cant: 2, nombre: "Fran", motivo: "No jugó en al menos 2 meses" },
     { cant: 2, nombre: "Ari", motivo: "No jugó en al menos 2 meses" },
-    { cant: 2, nombre: "Mati P", motivo: "Estuvo 2 meses sin jugar" },
-    { cant: 2, nombre: "Junquito", motivo: "Estuvo 2 meses sin jugar" },
+    { cant: 2, nombre: "Mati P", motivo: "No jugó en al menos 2 meses" },
+    { cant: 2, nombre: "Junquito", motivo: "No jugó en al menos 2 meses" },
     { cant: 1, nombre: "Chino", motivo: "Bajarse del partido 3 hs antes" },
-    { cant: 1, nombre: "Fran", motivo: "Estuvo 1 mes sin jugar" },
   ];
 
   return (
